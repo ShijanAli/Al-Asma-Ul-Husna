@@ -1,0 +1,893 @@
+[
+  {
+    "id": 1,
+    "arabic": "الرَّحْمَنُ",
+    "transliteration": "Ar-Rahman",
+    "bn": "আর-রাহমান",
+    "meaningBn": "পরম করুণাময়",
+    "meaningEn": "The Most Gracious",
+    "audio": "audio/001.mp3"
+  },
+  {
+    "id": 2,
+    "arabic": "الرَّحِيمُ",
+    "transliteration": "Ar-Raheem",
+    "bn": "আর-রাহীম",
+    "meaningBn": "অতি দয়ালু",
+    "meaningEn": "The Most Merciful",
+    "audio": "audio/002.mp3"
+  },
+  {
+    "id": 3,
+    "arabic": "الْمَلِكُ",
+    "transliteration": "Al-Malik",
+    "bn": "আল-মালিক",
+    "meaningBn": "সর্বময় অধিপতি",
+    "meaningEn": "The King, The Sovereign",
+    "audio": "audio/003.mp3"
+  },
+  {
+    "id": 4,
+    "arabic": "الْقُدُّوسُ",
+    "transliteration": "Al-Quddus",
+    "bn": "আল-কুদ্দুস",
+    "meaningBn": "অতি পবিত্র",
+    "meaningEn": "The Most Holy",
+    "audio": "audio/004.mp3"
+  },
+  {
+    "id": 5,
+    "arabic": "السَّلَامُ",
+    "transliteration": "As-Salam",
+    "bn": "আস-সালাম",
+    "meaningBn": "শান্তিদাতা",
+    "meaningEn": "The Source of Peace",
+    "audio": "audio/005.mp3"
+  },
+  {
+    "id": 6,
+    "arabic": "الْمُؤْمِنُ",
+    "transliteration": "Al-Mu'min",
+    "bn": "আল-মু'মিন",
+    "meaningBn": "নিরাপত্তাদানকারী",
+    "meaningEn": "The Giver of Security",
+    "audio": "audio/006.mp3"
+  },
+  {
+    "id": 7,
+    "arabic": "الْمُهَيْمِنُ",
+    "transliteration": "Al-Muhaymin",
+    "bn": "আল-মুহাইমিন",
+    "meaningBn": "রক্ষণাবেক্ষণকারী",
+    "meaningEn": "The Guardian",
+    "audio": "audio/007.mp3"
+  },
+  {
+    "id": 8,
+    "arabic": "الْعَزِيزُ",
+    "transliteration": "Al-Aziz",
+    "bn": "আল-আযীয",
+    "meaningBn": "মহা পরাক্রমশালী",
+    "meaningEn": "The Almighty",
+    "audio": "audio/008.mp3"
+  },
+  {
+    "id": 9,
+    "arabic": "الْجَبَّارُ",
+    "transliteration": "Al-Jabbar",
+    "bn": "আল-জাব্বার",
+    "meaningBn": "মহাপ্রতাপশালী",
+    "meaningEn": "The Compeller",
+    "audio": "audio/009.mp3"
+  },
+  {
+    "id": 10,
+    "arabic": "الْمُتَكَبِّرُ",
+    "transliteration": "Al-Mutakabbir",
+    "bn": "আল-মুতাকাব্বির",
+    "meaningBn": "গৌরবান্বিত, মহিমান্বিত",
+    "meaningEn": "The Supreme in Greatness",
+    "audio": "audio/010.mp3"
+  },
+  {
+    "id": 11,
+    "arabic": "الْخَالِقُ",
+    "transliteration": "Al-Khaliq",
+    "bn": "আল-খালিক",
+    "meaningBn": "সৃষ্টিকর্তা",
+    "meaningEn": "The Creator",
+    "audio": "audio/011.mp3"
+  },
+  {
+    "id": 12,
+    "arabic": "الْبَارِئُ",
+    "transliteration": "Al-Bari'",
+    "bn": "আল-বারি",
+    "meaningBn": "উদ্ভাবনকর্তা",
+    "meaningEn": "The Evolver",
+    "audio": "audio/012.mp3"
+  },
+  {
+    "id": 13,
+    "arabic": "الْمُصَوِّرُ",
+    "transliteration": "Al-Musawwir",
+    "bn": "আল-মুসাওয়ির",
+    "meaningBn": "আকৃতিদানকারী",
+    "meaningEn": "The Fashioner",
+    "audio": "audio/013.mp3"
+  },
+  {
+    "id": 14,
+    "arabic": "الْغَفَّارُ",
+    "transliteration": "Al-Ghaffar",
+    "bn": "আল-গাফ্ফার",
+    "meaningBn": "অতি ক্ষমাশীল",
+    "meaningEn": "The Constant Forgiver",
+    "audio": "audio/014.mp3"
+  },
+  {
+    "id": 15,
+    "arabic": "الْقَهَّارُ",
+    "transliteration": "Al-Qahhar",
+    "bn": "আল-কাহ্হার",
+    "meaningBn": "মহাপরাক্রমশালী, সর্বজয়ী",
+    "meaningEn": "The All-Subduer",
+    "audio": "audio/015.mp3"
+  },
+  {
+    "id": 16,
+    "arabic": "الْوَهَّابُ",
+    "transliteration": "Al-Wahhab",
+    "bn": "আল-ওয়াহ্হাব",
+    "meaningBn": "মহাদাতা",
+    "meaningEn": "The Supreme Bestower",
+    "audio": "audio/016.mp3"
+  },
+  {
+    "id": 17,
+    "arabic": "الرَّزَّاقُ",
+    "transliteration": "Ar-Razzaq",
+    "bn": "আর-রাজ্জাক",
+    "meaningBn": "রিযিকদাতা",
+    "meaningEn": "The Provider",
+    "audio": "audio/017.mp3"
+  },
+  {
+    "id": 18,
+    "arabic": "الْفَتَّاحُ",
+    "transliteration": "Al-Fattah",
+    "bn": "আল-ফাত্তাহ",
+    "meaningBn": "উন্মুক্তকারী, মীমাংসাকারী",
+    "meaningEn": "The Opener, The Judge",
+    "audio": "audio/018.mp3"
+  },
+  {
+    "id": 19,
+    "arabic": "الْعَلِيمُ",
+    "transliteration": "Al-Alim",
+    "bn": "আল-আলীম",
+    "meaningBn": "সর্বজ্ঞ",
+    "meaningEn": "The All-Knowing",
+    "audio": "audio/019.mp3"
+  },
+  {
+    "id": 20,
+    "arabic": "الْقَابِضُ",
+    "transliteration": "Al-Qabid",
+    "bn": "আল-কাবিদ",
+    "meaningBn": "সংকুচিতকারী",
+    "meaningEn": "The Withholder",
+    "audio": "audio/020.mp3"
+  },
+  {
+    "id": 21,
+    "arabic": "الْبَاسِطُ",
+    "transliteration": "Al-Basit",
+    "bn": "আল-বাসিত",
+    "meaningBn": "প্রসারণকারী",
+    "meaningEn": "The Extender",
+    "audio": "audio/021.mp3"
+  },
+  {
+    "id": 22,
+    "arabic": "الْخَافِضُ",
+    "transliteration": "Al-Khafid",
+    "bn": "আল-খাফিদ",
+    "meaningBn": "অবনতকারী",
+    "meaningEn": "The Reducer",
+    "audio": "audio/022.mp3"
+  },
+  {
+    "id": 23,
+    "arabic": "الرَّافِعُ",
+    "transliteration": "Ar-Rafi'",
+    "bn": "আর-রাফি",
+    "meaningBn": "উন্নতকারী",
+    "meaningEn": "The Exalter",
+    "audio": "audio/023.mp3"
+  },
+  {
+    "id": 24,
+    "arabic": "الْمُعِزُّ",
+    "transliteration": "Al-Mu'izz",
+    "bn": "আল-মুইয্য",
+    "meaningBn": "সম্মানদাতা",
+    "meaningEn": "The Honourer",
+    "audio": "audio/024.mp3"
+  },
+  {
+    "id": 25,
+    "arabic": "الْمُذِلُّ",
+    "transliteration": "Al-Mudhill",
+    "bn": "আল-মুযিল্ল",
+    "meaningBn": "লাঞ্ছনাদানকারী",
+    "meaningEn": "The Dishonourer",
+    "audio": "audio/025.mp3"
+  },
+  {
+    "id": 26,
+    "arabic": "السَّمِيعُ",
+    "transliteration": "As-Sami'",
+    "bn": "আস-সামী",
+    "meaningBn": "সর্বশ্রোতা",
+    "meaningEn": "The All-Hearing",
+    "audio": "audio/026.mp3"
+  },
+  {
+    "id": 27,
+    "arabic": "الْبَصِيرُ",
+    "transliteration": "Al-Basir",
+    "bn": "আল-বাসীর",
+    "meaningBn": "সর্বদ্রষ্টা",
+    "meaningEn": "The All-Seeing",
+    "audio": "audio/027.mp3"
+  },
+  {
+    "id": 28,
+    "arabic": "الْحَكَمُ",
+    "transliteration": "Al-Hakam",
+    "bn": "আল-হাকাম",
+    "meaningBn": "বিচারক, ফয়সালাকারী",
+    "meaningEn": "The Judge",
+    "audio": "audio/028.mp3"
+  },
+  {
+    "id": 29,
+    "arabic": "الْعَدْلُ",
+    "transliteration": "Al-Adl",
+    "bn": "আল-আদল",
+    "meaningBn": "ন্যায়বিচারক",
+    "meaningEn": "The Utterly Just",
+    "audio": "audio/029.mp3"
+  },
+  {
+    "id": 30,
+    "arabic": "اللَّطِيفُ",
+    "transliteration": "Al-Latif",
+    "bn": "আল-লাতীফ",
+    "meaningBn": "সূক্ষ্মদর্শী, অতি সূক্ষ্ম জ্ঞানী",
+    "meaningEn": "The Subtle One",
+    "audio": "audio/030.mp3"
+  },
+  {
+    "id": 31,
+    "arabic": "الْخَبِيرُ",
+    "transliteration": "Al-Khabir",
+    "bn": "আল-খাবীর",
+    "meaningBn": "সর্ববিষয়ে অবগত",
+    "meaningEn": "The All-Aware",
+    "audio": "audio/031.mp3"
+  },
+  {
+    "id": 32,
+    "arabic": "الْحَلِيمُ",
+    "transliteration": "Al-Halim",
+    "bn": "আল-হালীম",
+    "meaningBn": "পরম সহনশীল",
+    "meaningEn": "The Forbearing",
+    "audio": "audio/032.mp3"
+  },
+  {
+    "id": 33,
+    "arabic": "الْعَظِيمُ",
+    "transliteration": "Al-Azim",
+    "bn": "আল-আযীম",
+    "meaningBn": "মহান",
+    "meaningEn": "The Magnificent",
+    "audio": "audio/033.mp3"
+  },
+  {
+    "id": 34,
+    "arabic": "الْغَفُورُ",
+    "transliteration": "Al-Ghafur",
+    "bn": "আল-গাফূর",
+    "meaningBn": "পরম ক্ষমাশীল",
+    "meaningEn": "The Great Forgiver",
+    "audio": "audio/034.mp3"
+  },
+  {
+    "id": 35,
+    "arabic": "الشَّكُورُ",
+    "transliteration": "Ash-Shakur",
+    "bn": "আশ-শাকূর",
+    "meaningBn": "গুণগ্রাহী",
+    "meaningEn": "The Most Appreciative",
+    "audio": "audio/035.mp3"
+  },
+  {
+    "id": 36,
+    "arabic": "الْعَلِيُّ",
+    "transliteration": "Al-Ali",
+    "bn": "আল-আলী",
+    "meaningBn": "সুউচ্চ",
+    "meaningEn": "The Most High",
+    "audio": "audio/036.mp3"
+  },
+  {
+    "id": 37,
+    "arabic": "الْكَبِيرُ",
+    "transliteration": "Al-Kabir",
+    "bn": "আল-কাবীর",
+    "meaningBn": "সর্বশ্রেষ্ঠ",
+    "meaningEn": "The Most Great",
+    "audio": "audio/037.mp3"
+  },
+  {
+    "id": 38,
+    "arabic": "الْحَفِيظُ",
+    "transliteration": "Al-Hafiz",
+    "bn": "আল-হাফীয",
+    "meaningBn": "মহারক্ষক",
+    "meaningEn": "The Preserver",
+    "audio": "audio/038.mp3"
+  },
+  {
+    "id": 39,
+    "arabic": "الْمُقِيتُ",
+    "transliteration": "Al-Muqit",
+    "bn": "আল-মুকীত",
+    "meaningBn": "জীবনোপকরণ ও শক্তিদাতা",
+    "meaningEn": "The Sustainer",
+    "audio": "audio/039.mp3"
+  },
+  {
+    "id": 40,
+    "arabic": "الْحَسِيبُ",
+    "transliteration": "Al-Hasib",
+    "bn": "আল-হাসীব",
+    "meaningBn": "হিসাব গ্রহণকারী, যথেষ্ট",
+    "meaningEn": "The Reckoner",
+    "audio": "audio/040.mp3"
+  },
+  {
+    "id": 41,
+    "arabic": "الْجَلِيلُ",
+    "transliteration": "Al-Jalil",
+    "bn": "আল-জালীল",
+    "meaningBn": "মহিমান্বিত",
+    "meaningEn": "The Majestic",
+    "audio": "audio/041.mp3"
+  },
+  {
+    "id": 42,
+    "arabic": "الْكَرِيمُ",
+    "transliteration": "Al-Karim",
+    "bn": "আল-কারীম",
+    "meaningBn": "মহানুভব, সম্মানিত",
+    "meaningEn": "The Most Generous",
+    "audio": "audio/042.mp3"
+  },
+  {
+    "id": 43,
+    "arabic": "الرَّقِيبُ",
+    "transliteration": "Ar-Raqib",
+    "bn": "আর-রাকীব",
+    "meaningBn": "সদা পর্যবেক্ষক",
+    "meaningEn": "The Watchful",
+    "audio": "audio/043.mp3"
+  },
+  {
+    "id": 44,
+    "arabic": "الْمُجِيبُ",
+    "transliteration": "Al-Mujib",
+    "bn": "আল-মুজীব",
+    "meaningBn": "দোয়া কবুলকারী",
+    "meaningEn": "The Responsive One",
+    "audio": "audio/044.mp3"
+  },
+  {
+    "id": 45,
+    "arabic": "الْوَاسِعُ",
+    "transliteration": "Al-Wasi'",
+    "bn": "আল-ওয়াসি",
+    "meaningBn": "সর্বব্যাপী, প্রাচুর্যময়",
+    "meaningEn": "The All-Encompassing",
+    "audio": "audio/045.mp3"
+  },
+  {
+    "id": 46,
+    "arabic": "الْحَكِيمُ",
+    "transliteration": "Al-Hakim",
+    "bn": "আল-হাকীম",
+    "meaningBn": "প্রজ্ঞাময়",
+    "meaningEn": "The All-Wise",
+    "audio": "audio/046.mp3"
+  },
+  {
+    "id": 47,
+    "arabic": "الْوَدُودُ",
+    "transliteration": "Al-Wadud",
+    "bn": "আল-ওয়াদূদ",
+    "meaningBn": "প্রেমময়",
+    "meaningEn": "The Most Loving",
+    "audio": "audio/047.mp3"
+  },
+  {
+    "id": 48,
+    "arabic": "الْمَجِيدُ",
+    "transliteration": "Al-Majid",
+    "bn": "আল-মাজীদ",
+    "meaningBn": "গৌরবময়",
+    "meaningEn": "The Glorious",
+    "audio": "audio/048.mp3"
+  },
+  {
+    "id": 49,
+    "arabic": "الْبَاعِثُ",
+    "transliteration": "Al-Ba'ith",
+    "bn": "আল-বা'ইস",
+    "meaningBn": "পুনরুত্থানকারী",
+    "meaningEn": "The Resurrector",
+    "audio": "audio/049.mp3"
+  },
+  {
+    "id": 50,
+    "arabic": "الشَّهِيدُ",
+    "transliteration": "Ash-Shahid",
+    "bn": "আশ-শাহীদ",
+    "meaningBn": "সর্বসাক্ষী",
+    "meaningEn": "The Witness",
+    "audio": "audio/050.mp3"
+  },
+  {
+    "id": 51,
+    "arabic": "الْحَقُّ",
+    "transliteration": "Al-Haqq",
+    "bn": "আল-হাক্ক",
+    "meaningBn": "চিরসত্য",
+    "meaningEn": "The Absolute Truth",
+    "audio": "audio/051.mp3"
+  },
+  {
+    "id": 52,
+    "arabic": "الْوَكِيلُ",
+    "transliteration": "Al-Wakil",
+    "bn": "আল-ওয়াকীল",
+    "meaningBn": "কার্যনির্বাহক, ভরসাস্থল",
+    "meaningEn": "The Trustee",
+    "audio": "audio/052.mp3"
+  },
+  {
+    "id": 53,
+    "arabic": "الْقَوِيُّ",
+    "transliteration": "Al-Qawi",
+    "bn": "আল-কাওয়ী",
+    "meaningBn": "মহাশক্তিমান",
+    "meaningEn": "The All-Strong",
+    "audio": "audio/053.mp3"
+  },
+  {
+    "id": 54,
+    "arabic": "الْمَتِينُ",
+    "transliteration": "Al-Matin",
+    "bn": "আল-মাতীন",
+    "meaningBn": "সুদৃঢ়",
+    "meaningEn": "The Firm One",
+    "audio": "audio/054.mp3"
+  },
+  {
+    "id": 55,
+    "arabic": "الْوَلِيُّ",
+    "transliteration": "Al-Wali",
+    "bn": "আল-ওয়ালী",
+    "meaningBn": "অভিভাবক, বন্ধু",
+    "meaningEn": "The Protecting Friend",
+    "audio": "audio/055.mp3"
+  },
+  {
+    "id": 56,
+    "arabic": "الْحَمِيدُ",
+    "transliteration": "Al-Hamid",
+    "bn": "আল-হামীদ",
+    "meaningBn": "প্রশংসিত",
+    "meaningEn": "The Praiseworthy",
+    "audio": "audio/056.mp3"
+  },
+  {
+    "id": 57,
+    "arabic": "الْمُحْصِي",
+    "transliteration": "Al-Muhsi",
+    "bn": "আল-মুহসী",
+    "meaningBn": "সবকিছুর হিসাব রাখেন যিনি",
+    "meaningEn": "The Accounter",
+    "audio": "audio/057.mp3"
+  },
+  {
+    "id": 58,
+    "arabic": "الْمُبْدِئُ",
+    "transliteration": "Al-Mubdi'",
+    "bn": "আল-মুবদি",
+    "meaningBn": "প্রথম সৃষ্টিকারী",
+    "meaningEn": "The Originator",
+    "audio": "audio/058.mp3"
+  },
+  {
+    "id": 59,
+    "arabic": "الْمُعِيدُ",
+    "transliteration": "Al-Mu'id",
+    "bn": "আল-মুঈদ",
+    "meaningBn": "পুনঃসৃষ্টিকারী",
+    "meaningEn": "The Restorer",
+    "audio": "audio/059.mp3"
+  },
+  {
+    "id": 60,
+    "arabic": "الْمُحْيِي",
+    "transliteration": "Al-Muhyi",
+    "bn": "আল-মুহয়ী",
+    "meaningBn": "জীবনদাতা",
+    "meaningEn": "The Giver of Life",
+    "audio": "audio/060.mp3"
+  },
+  {
+    "id": 61,
+    "arabic": "الْمُمِيتُ",
+    "transliteration": "Al-Mumit",
+    "bn": "আল-মুমীত",
+    "meaningBn": "মৃত্যুদাতা",
+    "meaningEn": "The Creator of Death",
+    "audio": "audio/061.mp3"
+  },
+  {
+    "id": 62,
+    "arabic": "الْحَيُّ",
+    "transliteration": "Al-Hayy",
+    "bn": "আল-হাইয়্যু",
+    "meaningBn": "চিরঞ্জীব",
+    "meaningEn": "The Ever-Living",
+    "audio": "audio/062.mp3"
+  },
+  {
+    "id": 63,
+    "arabic": "الْقَيُّومُ",
+    "transliteration": "Al-Qayyum",
+    "bn": "আল-কাইয়্যূম",
+    "meaningBn": "চিরস্থায়ী ধারক",
+    "meaningEn": "The Self-Subsisting Sustainer",
+    "audio": "audio/063.mp3"
+  },
+  {
+    "id": 64,
+    "arabic": "الْوَاجِدُ",
+    "transliteration": "Al-Wajid",
+    "bn": "আল-ওয়াজিদ",
+    "meaningBn": "সবকিছুর অধিকারী",
+    "meaningEn": "The Finder, The Perceiver",
+    "audio": "audio/064.mp3"
+  },
+  {
+    "id": 65,
+    "arabic": "الْمَاجِدُ",
+    "transliteration": "Al-Majid",
+    "bn": "আল-মাজিদ",
+    "meaningBn": "মর্যাদাবান",
+    "meaningEn": "The Noble",
+    "audio": "audio/065.mp3"
+  },
+  {
+    "id": 66,
+    "arabic": "الْوَاحِدُ",
+    "transliteration": "Al-Wahid",
+    "bn": "আল-ওয়াহিদ",
+    "meaningBn": "এক ও অদ্বিতীয়",
+    "meaningEn": "The One",
+    "audio": "audio/066.mp3"
+  },
+  {
+    "id": 67,
+    "arabic": "الْأَحَدُ",
+    "transliteration": "Al-Ahad",
+    "bn": "আল-আহাদ",
+    "meaningBn": "একক",
+    "meaningEn": "The Unique",
+    "audio": "audio/067.mp3"
+  },
+  {
+    "id": 68,
+    "arabic": "الصَّمَدُ",
+    "transliteration": "As-Samad",
+    "bn": "আস-সামাদ",
+    "meaningBn": "অমুখাপেক্ষী",
+    "meaningEn": "The Eternal Refuge",
+    "audio": "audio/068.mp3"
+  },
+  {
+    "id": 69,
+    "arabic": "الْقَادِرُ",
+    "transliteration": "Al-Qadir",
+    "bn": "আল-কাদির",
+    "meaningBn": "সর্বশক্তিমান",
+    "meaningEn": "The Capable",
+    "audio": "audio/069.mp3"
+  },
+  {
+    "id": 70,
+    "arabic": "الْمُقْتَدِرُ",
+    "transliteration": "Al-Muqtadir",
+    "bn": "আল-মুকতাদির",
+    "meaningBn": "পূর্ণ ক্ষমতাবান",
+    "meaningEn": "The All-Powerful",
+    "audio": "audio/070.mp3"
+  },
+  {
+    "id": 71,
+    "arabic": "الْمُقَدِّمُ",
+    "transliteration": "Al-Muqaddim",
+    "bn": "আল-মুকাদ্দিম",
+    "meaningBn": "অগ্রবর্তীকারী",
+    "meaningEn": "The Expediter",
+    "audio": "audio/071.mp3"
+  },
+  {
+    "id": 72,
+    "arabic": "الْمُؤَخِّرُ",
+    "transliteration": "Al-Mu'akhkhir",
+    "bn": "আল-মুআখখির",
+    "meaningBn": "পশ্চাদবর্তীকারী",
+    "meaningEn": "The Delayer",
+    "audio": "audio/072.mp3"
+  },
+  {
+    "id": 73,
+    "arabic": "الْأَوَّلُ",
+    "transliteration": "Al-Awwal",
+    "bn": "আল-আউয়াল",
+    "meaningBn": "অনাদি, সর্বপ্রথম",
+    "meaningEn": "The First",
+    "audio": "audio/073.mp3"
+  },
+  {
+    "id": 74,
+    "arabic": "الْآخِرُ",
+    "transliteration": "Al-Akhir",
+    "bn": "আল-আখির",
+    "meaningBn": "অনন্ত, সর্বশেষ",
+    "meaningEn": "The Last",
+    "audio": "audio/074.mp3"
+  },
+  {
+    "id": 75,
+    "arabic": "الظَّاهِرُ",
+    "transliteration": "Az-Zahir",
+    "bn": "আয-যাহির",
+    "meaningBn": "প্রকাশ্য",
+    "meaningEn": "The Manifest",
+    "audio": "audio/075.mp3"
+  },
+  {
+    "id": 76,
+    "arabic": "الْبَاطِنُ",
+    "transliteration": "Al-Batin",
+    "bn": "আল-বাতিন",
+    "meaningBn": "গোপন",
+    "meaningEn": "The Hidden",
+    "audio": "audio/076.mp3"
+  },
+  {
+    "id": 77,
+    "arabic": "الْوَالِي",
+    "transliteration": "Al-Wali",
+    "bn": "আল-ওয়ালি",
+    "meaningBn": "শাসনকর্তা, পরিচালক",
+    "meaningEn": "The Governor",
+    "audio": "audio/077.mp3"
+  },
+  {
+    "id": 78,
+    "arabic": "الْمُتَعَالِي",
+    "transliteration": "Al-Muta'ali",
+    "bn": "আল-মুতাআলী",
+    "meaningBn": "সুমহান",
+    "meaningEn": "The Supremely Exalted",
+    "audio": "audio/078.mp3"
+  },
+  {
+    "id": 79,
+    "arabic": "الْبَرُّ",
+    "transliteration": "Al-Barr",
+    "bn": "আল-বার্র",
+    "meaningBn": "পরম হিতকারী",
+    "meaningEn": "The Source of Goodness",
+    "audio": "audio/079.mp3"
+  },
+  {
+    "id": 80,
+    "arabic": "التَّوَّابُ",
+    "transliteration": "At-Tawwab",
+    "bn": "আত-তাওয়্যাব",
+    "meaningBn": "তাওবা কবুলকারী",
+    "meaningEn": "The Accepter of Repentance",
+    "audio": "audio/080.mp3"
+  },
+  {
+    "id": 81,
+    "arabic": "الْمُنْتَقِمُ",
+    "transliteration": "Al-Muntaqim",
+    "bn": "আল-মুনতাকিম",
+    "meaningBn": "ন্যায্য প্রতিশোধ গ্রহণকারী",
+    "meaningEn": "The Avenger",
+    "audio": "audio/081.mp3"
+  },
+  {
+    "id": 82,
+    "arabic": "الْعَفُوُّ",
+    "transliteration": "Al-Afuww",
+    "bn": "আল-আফুউ",
+    "meaningBn": "মার্জনাকারী",
+    "meaningEn": "The Pardoner",
+    "audio": "audio/082.mp3"
+  },
+  {
+    "id": 83,
+    "arabic": "الرَّؤُوفُ",
+    "transliteration": "Ar-Ra'uf",
+    "bn": "আর-রাঊফ",
+    "meaningBn": "অতি স্নেহশীল",
+    "meaningEn": "The Compassionate",
+    "audio": "audio/083.mp3"
+  },
+  {
+    "id": 84,
+    "arabic": "مَالِكُ الْمُلْكِ",
+    "transliteration": "Malik-ul-Mulk",
+    "bn": "মালিকুল মুলক",
+    "meaningBn": "সকল রাজত্বের মালিক",
+    "meaningEn": "Owner of All Sovereignty",
+    "audio": "audio/084.mp3"
+  },
+  {
+    "id": 85,
+    "arabic": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+    "transliteration": "Dhul-Jalali wal-Ikram",
+    "bn": "যুল-জালালি ওয়াল ইকরাম",
+    "meaningBn": "মহিমা ও সম্মানের অধিকারী",
+    "meaningEn": "Lord of Majesty and Generosity",
+    "audio": "audio/085.mp3"
+  },
+  {
+    "id": 86,
+    "arabic": "الْمُقْسِطُ",
+    "transliteration": "Al-Muqsit",
+    "bn": "আল-মুকসিত",
+    "meaningBn": "ন্যায়পরায়ণ",
+    "meaningEn": "The Equitable",
+    "audio": "audio/086.mp3"
+  },
+  {
+    "id": 87,
+    "arabic": "الْجَامِعُ",
+    "transliteration": "Al-Jami'",
+    "bn": "আল-জামি",
+    "meaningBn": "একত্রকারী",
+    "meaningEn": "The Gatherer",
+    "audio": "audio/087.mp3"
+  },
+  {
+    "id": 88,
+    "arabic": "الْغَنِيُّ",
+    "transliteration": "Al-Ghani",
+    "bn": "আল-গানী",
+    "meaningBn": "অভাবমুক্ত, স্বয়ংসম্পূর্ণ",
+    "meaningEn": "The Self-Sufficient",
+    "audio": "audio/088.mp3"
+  },
+  {
+    "id": 89,
+    "arabic": "الْمُغْنِي",
+    "transliteration": "Al-Mughni",
+    "bn": "আল-মুগনী",
+    "meaningBn": "অভাব দূরকারী",
+    "meaningEn": "The Enricher",
+    "audio": "audio/089.mp3"
+  },
+  {
+    "id": 90,
+    "arabic": "الْمَانِعُ",
+    "transliteration": "Al-Mani'",
+    "bn": "আল-মানি",
+    "meaningBn": "প্রতিরোধকারী",
+    "meaningEn": "The Preventer",
+    "audio": "audio/090.mp3"
+  },
+  {
+    "id": 91,
+    "arabic": "الضَّارُّ",
+    "transliteration": "Ad-Darr",
+    "bn": "আদ-দার্র",
+    "meaningBn": "কল্যাণ-অকল্যাণের নিয়ন্তা (ক্ষতিরও সৃষ্টিকর্তা)",
+    "meaningEn": "The Distresser",
+    "audio": "audio/091.mp3"
+  },
+  {
+    "id": 92,
+    "arabic": "النَّافِعُ",
+    "transliteration": "An-Nafi'",
+    "bn": "আন-নাফি",
+    "meaningBn": "উপকারদাতা",
+    "meaningEn": "The Benefactor",
+    "audio": "audio/092.mp3"
+  },
+  {
+    "id": 93,
+    "arabic": "النُّورُ",
+    "transliteration": "An-Nur",
+    "bn": "আন-নূর",
+    "meaningBn": "আলো",
+    "meaningEn": "The Light",
+    "audio": "audio/093.mp3"
+  },
+  {
+    "id": 94,
+    "arabic": "الْهَادِي",
+    "transliteration": "Al-Hadi",
+    "bn": "আল-হাদী",
+    "meaningBn": "পথপ্রদর্শক",
+    "meaningEn": "The Guide",
+    "audio": "audio/094.mp3"
+  },
+  {
+    "id": 95,
+    "arabic": "الْبَدِيعُ",
+    "transliteration": "Al-Badi'",
+    "bn": "আল-বাদী",
+    "meaningBn": "অতুলনীয় উদ্ভাবক",
+    "meaningEn": "The Incomparable Originator",
+    "audio": "audio/095.mp3"
+  },
+  {
+    "id": 96,
+    "arabic": "الْبَاقِي",
+    "transliteration": "Al-Baqi",
+    "bn": "আল-বাকী",
+    "meaningBn": "চিরস্থায়ী",
+    "meaningEn": "The Everlasting",
+    "audio": "audio/096.mp3"
+  },
+  {
+    "id": 97,
+    "arabic": "الْوَارِثُ",
+    "transliteration": "Al-Warith",
+    "bn": "আল-ওয়ারিস",
+    "meaningBn": "চূড়ান্ত উত্তরাধিকারী",
+    "meaningEn": "The Inheritor",
+    "audio": "audio/097.mp3"
+  },
+  {
+    "id": 98,
+    "arabic": "الرَّشِيدُ",
+    "transliteration": "Ar-Rashid",
+    "bn": "আর-রশীদ",
+    "meaningBn": "সঠিক পথপ্রদর্শক",
+    "meaningEn": "The Guide to the Right Path",
+    "audio": "audio/098.mp3"
+  },
+  {
+    "id": 99,
+    "arabic": "الصَّبُورُ",
+    "transliteration": "As-Sabur",
+    "bn": "আস-সবূর",
+    "meaningBn": "পরম ধৈর্যশীল",
+    "meaningEn": "The Patient",
+    "audio": "audio/099.mp3"
+  }
+]
